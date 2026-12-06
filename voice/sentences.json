@@ -1,0 +1,161 @@
+{
+ "full_duration": 66.890875,
+ "sentence_sum_raw": 75.836041,
+ "scale": 0.8820459786396286,
+ "sentences": [
+  {
+   "sentence": "A wave of molasses twenty-five feet high swept through Boston at thirty-five miles an hour, and it killed twenty-one people.",
+   "start": 0.0,
+   "end": 5.242,
+   "duration": 5.242,
+   "words": 20
+  },
+  {
+   "sentence": "Boston, Massachusetts, January 15, 1919.",
+   "start": 5.242,
+   "end": 7.948,
+   "duration": 2.707,
+   "words": 5
+  },
+  {
+   "sentence": "The Purity Distilling Company kept two-point-three million gallons of molasses in a fifty-foot steel tank on Commercial Street.",
+   "start": 7.948,
+   "end": 13.373,
+   "duration": 5.425,
+   "words": 18
+  },
+  {
+   "sentence": "The molasses was fermented into alcohol for munitions.",
+   "start": 13.373,
+   "end": 15.845,
+   "duration": 2.471,
+   "words": 8
+  },
+  {
+   "sentence": "The tank had leaked for years.",
+   "start": 15.845,
+   "end": 17.584,
+   "duration": 1.74,
+   "words": 6
+  },
+  {
+   "sentence": "Children collected the syrup dripping down its sides.",
+   "start": 17.584,
+   "end": 19.873,
+   "duration": 2.289,
+   "words": 8
+  },
+  {
+   "sentence": "That day was warm, forty degrees after days of cold.",
+   "start": 19.873,
+   "end": 22.658,
+   "duration": 2.785,
+   "words": 10
+  },
+  {
+   "sentence": "The molasses inside expanded.",
+   "start": 22.658,
+   "end": 24.476,
+   "duration": 1.818,
+   "words": 4
+  },
+  {
+   "sentence": "The steel was too thin.",
+   "start": 24.476,
+   "end": 26.059,
+   "duration": 1.583,
+   "words": 5
+  },
+  {
+   "sentence": "Rivets shot off like bullets.",
+   "start": 26.059,
+   "end": 27.72,
+   "duration": 1.661,
+   "words": 5
+  },
+  {
+   "sentence": "The tank ripped open.",
+   "start": 27.72,
+   "end": 29.068,
+   "duration": 1.348,
+   "words": 4
+  },
+  {
+   "sentence": "A wave twenty-five feet high and a hundred and sixty feet wide swept down the street at thirty-five miles an hour.",
+   "start": 29.068,
+   "end": 33.865,
+   "duration": 4.797,
+   "words": 21
+  },
+  {
+   "sentence": "Luckily, the tank was full of molasses, not explosives.",
+   "start": 33.865,
+   "end": 36.781,
+   "duration": 2.916,
+   "words": 9
+  },
+  {
+   "sentence": "Unluckily, molasses is forty percent denser than water, so it hit like a solid wall.",
+   "start": 36.781,
+   "end": 40.847,
+   "duration": 4.066,
+   "words": 15
+  },
+  {
+   "sentence": "They say slow as molasses \u2014 but that day it moved at thirty-five miles an hour.",
+   "start": 40.847,
+   "end": 44.547,
+   "duration": 3.7,
+   "words": 15
+  },
+  {
+   "sentence": "The problem was stored energy.",
+   "start": 44.547,
+   "end": 46.339,
+   "duration": 1.792,
+   "words": 5
+  },
+  {
+   "sentence": "Molasses held fifty feet up is a giant jar of honey tipped over \u2014 only this jar weighed thirteen thousand tons.",
+   "start": 46.339,
+   "end": 52.077,
+   "duration": 5.738,
+   "words": 20
+  },
+  {
+   "sentence": "Gravity turned that height into speed.",
+   "start": 52.077,
+   "end": 54.235,
+   "duration": 2.158,
+   "words": 6
+  },
+  {
+   "sentence": "After that, tanks had to be built stronger and inspected.",
+   "start": 54.235,
+   "end": 57.098,
+   "duration": 2.863,
+   "words": 10
+  },
+  {
+   "sentence": "The disaster led to stricter construction standards and one of the longest trials in history.",
+   "start": 57.098,
+   "end": 61.53,
+   "duration": 4.432,
+   "words": 15
+  },
+  {
+   "sentence": "Cleanup took two weeks.",
+   "start": 61.53,
+   "end": 62.877,
+   "duration": 1.348,
+   "words": 4
+  },
+  {
+   "sentence": "And people said the North End still smelled of molasses on hot summer days \u2014 for decades.",
+   "start": 62.877,
+   "end": 66.891,
+   "duration": 4.013,
+   "words": 16
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "duration_s": 66.891,
+ "flash": [
+  157,
+  160
+ ],
+ "fps": 30,
+ "note": "Boundaries timed 2026-12-06 to voice/words.json sentence starts. Shot 1 hook, 2 setting, 3 leaks/kid/warm day, 4 burst, 5 snap, 6 deadpan, 7 slow/stored energy, 8 honey-jar analogy, 9 consequence, 10 callback.",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 157
+  },
+  {
+   "id": 2,
+   "a": 157,
+   "b": 475
+  },
+  {
+   "id": 3,
+   "a": 475,
+   "b": 734
+  },
+  {
+   "id": 4,
+   "a": 734,
+   "b": 872
+  },
+  {
+   "id": 5,
+   "a": 872,
+   "b": 1016
+  },
+  {
+   "id": 6,
+   "a": 1016,
+   "b": 1225
+  },
+  {
+   "id": 7,
+   "a": 1225,
+   "b": 1390
+  },
+  {
+   "id": 8,
+   "a": 1390,
+   "b": 1627
+  },
+  {
+   "id": 9,
+   "a": 1627,
+   "b": 1846
+  },
+  {
+   "id": 10,
+   "a": 1846,
+   "b": 2007
+  }
+ ]
+}

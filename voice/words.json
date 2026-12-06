@@ -1,0 +1,1147 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.072
+ },
+ {
+  "word": "wave",
+  "start": 0.112,
+  "end": 0.291
+ },
+ {
+  "word": "of",
+  "start": 0.331,
+  "end": 0.439
+ },
+ {
+  "word": "molasses",
+  "start": 0.479,
+  "end": 0.801
+ },
+ {
+  "word": "twenty-five",
+  "start": 0.841,
+  "end": 1.271
+ },
+ {
+  "word": "feet",
+  "start": 1.311,
+  "end": 1.491
+ },
+ {
+  "word": "high",
+  "start": 1.531,
+  "end": 1.71
+ },
+ {
+  "word": "swept",
+  "start": 1.75,
+  "end": 1.965
+ },
+ {
+  "word": "through",
+  "start": 2.005,
+  "end": 2.292
+ },
+ {
+  "word": "Boston",
+  "start": 2.332,
+  "end": 2.583
+ },
+ {
+  "word": "at",
+  "start": 2.623,
+  "end": 2.731
+ },
+ {
+  "word": "thirty-five",
+  "start": 2.771,
+  "end": 3.201
+ },
+ {
+  "word": "miles",
+  "start": 3.241,
+  "end": 3.456
+ },
+ {
+  "word": "an",
+  "start": 3.496,
+  "end": 3.603
+ },
+ {
+  "word": "hour,",
+  "start": 3.643,
+  "end": 3.859
+ },
+ {
+  "word": "and",
+  "start": 3.899,
+  "end": 4.042
+ },
+ {
+  "word": "it",
+  "start": 4.082,
+  "end": 4.19
+ },
+ {
+  "word": "killed",
+  "start": 4.23,
+  "end": 4.481
+ },
+ {
+  "word": "twenty-one",
+  "start": 4.521,
+  "end": 4.915
+ },
+ {
+  "word": "people.",
+  "start": 4.955,
+  "end": 5.242
+ },
+ {
+  "word": "Boston,",
+  "start": 5.242,
+  "end": 5.739
+ },
+ {
+  "word": "Massachusetts,",
+  "start": 5.779,
+  "end": 6.71
+ },
+ {
+  "word": "January",
+  "start": 6.75,
+  "end": 7.247
+ },
+ {
+  "word": "15,",
+  "start": 7.287,
+  "end": 7.536
+ },
+ {
+  "word": "1919.",
+  "start": 7.576,
+  "end": 7.948
+ },
+ {
+  "word": "The",
+  "start": 7.948,
+  "end": 8.097
+ },
+ {
+  "word": "Purity",
+  "start": 8.137,
+  "end": 8.396
+ },
+ {
+  "word": "Distilling",
+  "start": 8.436,
+  "end": 8.844
+ },
+ {
+  "word": "Company",
+  "start": 8.884,
+  "end": 9.18
+ },
+ {
+  "word": "kept",
+  "start": 9.22,
+  "end": 9.406
+ },
+ {
+  "word": "two-point-three",
+  "start": 9.446,
+  "end": 10.039
+ },
+ {
+  "word": "million",
+  "start": 10.079,
+  "end": 10.375
+ },
+ {
+  "word": "gallons",
+  "start": 10.415,
+  "end": 10.712
+ },
+ {
+  "word": "of",
+  "start": 10.752,
+  "end": 10.863
+ },
+ {
+  "word": "molasses",
+  "start": 10.903,
+  "end": 11.237
+ },
+ {
+  "word": "in",
+  "start": 11.277,
+  "end": 11.388
+ },
+ {
+  "word": "a",
+  "start": 11.428,
+  "end": 11.502
+ },
+ {
+  "word": "fifty-foot",
+  "start": 11.542,
+  "end": 11.95
+ },
+ {
+  "word": "steel",
+  "start": 11.99,
+  "end": 12.212
+ },
+ {
+  "word": "tank",
+  "start": 12.252,
+  "end": 12.438
+ },
+ {
+  "word": "on",
+  "start": 12.478,
+  "end": 12.589
+ },
+ {
+  "word": "Commercial",
+  "start": 12.629,
+  "end": 13.037
+ },
+ {
+  "word": "Street.",
+  "start": 13.077,
+  "end": 13.373
+ },
+ {
+  "word": "The",
+  "start": 13.373,
+  "end": 13.532
+ },
+ {
+  "word": "molasses",
+  "start": 13.572,
+  "end": 13.931
+ },
+ {
+  "word": "was",
+  "start": 13.971,
+  "end": 14.13
+ },
+ {
+  "word": "fermented",
+  "start": 14.17,
+  "end": 14.569
+ },
+ {
+  "word": "into",
+  "start": 14.609,
+  "end": 14.808
+ },
+ {
+  "word": "alcohol",
+  "start": 14.848,
+  "end": 15.167
+ },
+ {
+  "word": "for",
+  "start": 15.207,
+  "end": 15.366
+ },
+ {
+  "word": "munitions.",
+  "start": 15.406,
+  "end": 15.845
+ },
+ {
+  "word": "The",
+  "start": 15.845,
+  "end": 16.043
+ },
+ {
+  "word": "tank",
+  "start": 16.083,
+  "end": 16.332
+ },
+ {
+  "word": "had",
+  "start": 16.372,
+  "end": 16.57
+ },
+ {
+  "word": "leaked",
+  "start": 16.61,
+  "end": 16.958
+ },
+ {
+  "word": "for",
+  "start": 16.998,
+  "end": 17.197
+ },
+ {
+  "word": "years.",
+  "start": 17.237,
+  "end": 17.584
+ },
+ {
+  "word": "Children",
+  "start": 17.584,
+  "end": 17.919
+ },
+ {
+  "word": "collected",
+  "start": 17.959,
+  "end": 18.331
+ },
+ {
+  "word": "the",
+  "start": 18.371,
+  "end": 18.52
+ },
+ {
+  "word": "syrup",
+  "start": 18.56,
+  "end": 18.783
+ },
+ {
+  "word": "dripping",
+  "start": 18.823,
+  "end": 19.158
+ },
+ {
+  "word": "down",
+  "start": 19.198,
+  "end": 19.384
+ },
+ {
+  "word": "its",
+  "start": 19.424,
+  "end": 19.572
+ },
+ {
+  "word": "sides.",
+  "start": 19.612,
+  "end": 19.873
+ },
+ {
+  "word": "That",
+  "start": 19.873,
+  "end": 20.102
+ },
+ {
+  "word": "day",
+  "start": 20.142,
+  "end": 20.325
+ },
+ {
+  "word": "was",
+  "start": 20.365,
+  "end": 20.548
+ },
+ {
+  "word": "warm,",
+  "start": 20.588,
+  "end": 20.862
+ },
+ {
+  "word": "forty",
+  "start": 20.902,
+  "end": 21.177
+ },
+ {
+  "word": "degrees",
+  "start": 21.217,
+  "end": 21.583
+ },
+ {
+  "word": "after",
+  "start": 21.623,
+  "end": 21.897
+ },
+ {
+  "word": "days",
+  "start": 21.937,
+  "end": 22.166
+ },
+ {
+  "word": "of",
+  "start": 22.206,
+  "end": 22.343
+ },
+ {
+  "word": "cold.",
+  "start": 22.383,
+  "end": 22.658
+ },
+ {
+  "word": "The",
+  "start": 22.658,
+  "end": 22.884
+ },
+ {
+  "word": "molasses",
+  "start": 22.924,
+  "end": 23.434
+ },
+ {
+  "word": "inside",
+  "start": 23.474,
+  "end": 23.87
+ },
+ {
+  "word": "expanded.",
+  "start": 23.91,
+  "end": 24.476
+ },
+ {
+  "word": "The",
+  "start": 24.476,
+  "end": 24.713
+ },
+ {
+  "word": "steel",
+  "start": 24.753,
+  "end": 25.109
+ },
+ {
+  "word": "was",
+  "start": 25.149,
+  "end": 25.386
+ },
+ {
+  "word": "too",
+  "start": 25.426,
+  "end": 25.663
+ },
+ {
+  "word": "thin.",
+  "start": 25.703,
+  "end": 26.059
+ },
+ {
+  "word": "Rivets",
+  "start": 26.059,
+  "end": 26.409
+ },
+ {
+  "word": "shot",
+  "start": 26.449,
+  "end": 26.699
+ },
+ {
+  "word": "off",
+  "start": 26.739,
+  "end": 26.94
+ },
+ {
+  "word": "like",
+  "start": 26.98,
+  "end": 27.23
+ },
+ {
+  "word": "bullets.",
+  "start": 27.27,
+  "end": 27.72
+ },
+ {
+  "word": "The",
+  "start": 27.72,
+  "end": 27.943
+ },
+ {
+  "word": "tank",
+  "start": 27.983,
+  "end": 28.262
+ },
+ {
+  "word": "ripped",
+  "start": 28.302,
+  "end": 28.693
+ },
+ {
+  "word": "open.",
+  "start": 28.733,
+  "end": 29.068
+ },
+ {
+  "word": "A",
+  "start": 29.068,
+  "end": 29.137
+ },
+ {
+  "word": "wave",
+  "start": 29.177,
+  "end": 29.351
+ },
+ {
+  "word": "twenty-five",
+  "start": 29.391,
+  "end": 29.808
+ },
+ {
+  "word": "feet",
+  "start": 29.848,
+  "end": 30.022
+ },
+ {
+  "word": "high",
+  "start": 30.062,
+  "end": 30.236
+ },
+ {
+  "word": "and",
+  "start": 30.276,
+  "end": 30.415
+ },
+ {
+  "word": "a",
+  "start": 30.455,
+  "end": 30.525
+ },
+ {
+  "word": "hundred",
+  "start": 30.565,
+  "end": 30.843
+ },
+ {
+  "word": "and",
+  "start": 30.883,
+  "end": 31.022
+ },
+ {
+  "word": "sixty",
+  "start": 31.062,
+  "end": 31.27
+ },
+ {
+  "word": "feet",
+  "start": 31.31,
+  "end": 31.484
+ },
+ {
+  "word": "wide",
+  "start": 31.524,
+  "end": 31.698
+ },
+ {
+  "word": "swept",
+  "start": 31.738,
+  "end": 31.946
+ },
+ {
+  "word": "down",
+  "start": 31.986,
+  "end": 32.16
+ },
+ {
+  "word": "the",
+  "start": 32.2,
+  "end": 32.339
+ },
+ {
+  "word": "street",
+  "start": 32.379,
+  "end": 32.623
+ },
+ {
+  "word": "at",
+  "start": 32.663,
+  "end": 32.767
+ },
+ {
+  "word": "thirty-five",
+  "start": 32.807,
+  "end": 33.224
+ },
+ {
+  "word": "miles",
+  "start": 33.264,
+  "end": 33.473
+ },
+ {
+  "word": "an",
+  "start": 33.513,
+  "end": 33.617
+ },
+ {
+  "word": "hour.",
+  "start": 33.657,
+  "end": 33.865
+ },
+ {
+  "word": "Luckily,",
+  "start": 33.865,
+  "end": 34.283
+ },
+ {
+  "word": "the",
+  "start": 34.323,
+  "end": 34.508
+ },
+ {
+  "word": "tank",
+  "start": 34.548,
+  "end": 34.78
+ },
+ {
+  "word": "was",
+  "start": 34.82,
+  "end": 35.005
+ },
+ {
+  "word": "full",
+  "start": 35.045,
+  "end": 35.277
+ },
+ {
+  "word": "of",
+  "start": 35.317,
+  "end": 35.456
+ },
+ {
+  "word": "molasses,",
+  "start": 35.496,
+  "end": 35.959
+ },
+ {
+  "word": "not",
+  "start": 35.999,
+  "end": 36.185
+ },
+ {
+  "word": "explosives.",
+  "start": 36.225,
+  "end": 36.781
+ },
+ {
+  "word": "Unluckily,",
+  "start": 36.781,
+  "end": 37.235
+ },
+ {
+  "word": "molasses",
+  "start": 37.275,
+  "end": 37.646
+ },
+ {
+  "word": "is",
+  "start": 37.686,
+  "end": 37.81
+ },
+ {
+  "word": "forty",
+  "start": 37.85,
+  "end": 38.097
+ },
+ {
+  "word": "percent",
+  "start": 38.137,
+  "end": 38.467
+ },
+ {
+  "word": "denser",
+  "start": 38.507,
+  "end": 38.796
+ },
+ {
+  "word": "than",
+  "start": 38.836,
+  "end": 39.042
+ },
+ {
+  "word": "water,",
+  "start": 39.082,
+  "end": 39.371
+ },
+ {
+  "word": "so",
+  "start": 39.411,
+  "end": 39.534
+ },
+ {
+  "word": "it",
+  "start": 39.574,
+  "end": 39.698
+ },
+ {
+  "word": "hit",
+  "start": 39.738,
+  "end": 39.903
+ },
+ {
+  "word": "like",
+  "start": 39.943,
+  "end": 40.149
+ },
+ {
+  "word": "a",
+  "start": 40.189,
+  "end": 40.272
+ },
+ {
+  "word": "solid",
+  "start": 40.312,
+  "end": 40.559
+ },
+ {
+  "word": "wall.",
+  "start": 40.599,
+  "end": 40.847
+ },
+ {
+  "word": "They",
+  "start": 40.847,
+  "end": 41.048
+ },
+ {
+  "word": "say",
+  "start": 41.088,
+  "end": 41.249
+ },
+ {
+  "word": "slow",
+  "start": 41.289,
+  "end": 41.49
+ },
+ {
+  "word": "as",
+  "start": 41.53,
+  "end": 41.651
+ },
+ {
+  "word": "molasses",
+  "start": 41.691,
+  "end": 42.053
+ },
+ {
+  "word": "but",
+  "start": 42.093,
+  "end": 42.254
+ },
+ {
+  "word": "that",
+  "start": 42.294,
+  "end": 42.496
+ },
+ {
+  "word": "day",
+  "start": 42.536,
+  "end": 42.697
+ },
+ {
+  "word": "it",
+  "start": 42.737,
+  "end": 42.857
+ },
+ {
+  "word": "moved",
+  "start": 42.897,
+  "end": 43.139
+ },
+ {
+  "word": "at",
+  "start": 43.179,
+  "end": 43.3
+ },
+ {
+  "word": "thirty-five",
+  "start": 43.34,
+  "end": 43.823
+ },
+ {
+  "word": "miles",
+  "start": 43.863,
+  "end": 44.104
+ },
+ {
+  "word": "an",
+  "start": 44.144,
+  "end": 44.265
+ },
+ {
+  "word": "hour.",
+  "start": 44.305,
+  "end": 44.547
+ },
+ {
+  "word": "The",
+  "start": 44.547,
+  "end": 44.757
+ },
+ {
+  "word": "problem",
+  "start": 44.797,
+  "end": 45.218
+ },
+ {
+  "word": "was",
+  "start": 45.258,
+  "end": 45.469
+ },
+ {
+  "word": "stored",
+  "start": 45.509,
+  "end": 45.877
+ },
+ {
+  "word": "energy.",
+  "start": 45.917,
+  "end": 46.339
+ },
+ {
+  "word": "Molasses",
+  "start": 46.339,
+  "end": 46.746
+ },
+ {
+  "word": "held",
+  "start": 46.786,
+  "end": 47.012
+ },
+ {
+  "word": "fifty",
+  "start": 47.052,
+  "end": 47.324
+ },
+ {
+  "word": "feet",
+  "start": 47.364,
+  "end": 47.59
+ },
+ {
+  "word": "up",
+  "start": 47.63,
+  "end": 47.766
+ },
+ {
+  "word": "is",
+  "start": 47.806,
+  "end": 47.942
+ },
+ {
+  "word": "a",
+  "start": 47.982,
+  "end": 48.072
+ },
+ {
+  "word": "giant",
+  "start": 48.112,
+  "end": 48.384
+ },
+ {
+  "word": "jar",
+  "start": 48.424,
+  "end": 48.605
+ },
+ {
+  "word": "of",
+  "start": 48.645,
+  "end": 48.78
+ },
+ {
+  "word": "honey",
+  "start": 48.82,
+  "end": 49.092
+ },
+ {
+  "word": "tipped",
+  "start": 49.132,
+  "end": 49.449
+ },
+ {
+  "word": "over",
+  "start": 49.489,
+  "end": 49.715
+ },
+ {
+  "word": "only",
+  "start": 49.755,
+  "end": 49.981
+ },
+ {
+  "word": "this",
+  "start": 50.021,
+  "end": 50.248
+ },
+ {
+  "word": "jar",
+  "start": 50.288,
+  "end": 50.469
+ },
+ {
+  "word": "weighed",
+  "start": 50.509,
+  "end": 50.871
+ },
+ {
+  "word": "thirteen",
+  "start": 50.911,
+  "end": 51.318
+ },
+ {
+  "word": "thousand",
+  "start": 51.358,
+  "end": 51.765
+ },
+ {
+  "word": "tons.",
+  "start": 51.805,
+  "end": 52.077
+ },
+ {
+  "word": "Gravity",
+  "start": 52.077,
+  "end": 52.478
+ },
+ {
+  "word": "turned",
+  "start": 52.518,
+  "end": 52.87
+ },
+ {
+  "word": "that",
+  "start": 52.91,
+  "end": 53.161
+ },
+ {
+  "word": "height",
+  "start": 53.201,
+  "end": 53.552
+ },
+ {
+  "word": "into",
+  "start": 53.592,
+  "end": 53.843
+ },
+ {
+  "word": "speed.",
+  "start": 53.883,
+  "end": 54.235
+ },
+ {
+  "word": "After",
+  "start": 54.235,
+  "end": 54.494
+ },
+ {
+  "word": "that,",
+  "start": 54.534,
+  "end": 54.793
+ },
+ {
+  "word": "tanks",
+  "start": 54.833,
+  "end": 55.092
+ },
+ {
+  "word": "had",
+  "start": 55.132,
+  "end": 55.304
+ },
+ {
+  "word": "to",
+  "start": 55.344,
+  "end": 55.474
+ },
+ {
+  "word": "be",
+  "start": 55.514,
+  "end": 55.643
+ },
+ {
+  "word": "built",
+  "start": 55.683,
+  "end": 55.942
+ },
+ {
+  "word": "stronger",
+  "start": 55.982,
+  "end": 56.371
+ },
+ {
+  "word": "and",
+  "start": 56.411,
+  "end": 56.583
+ },
+ {
+  "word": "inspected.",
+  "start": 56.623,
+  "end": 57.098
+ },
+ {
+  "word": "The",
+  "start": 57.098,
+  "end": 57.263
+ },
+ {
+  "word": "disaster",
+  "start": 57.303,
+  "end": 57.674
+ },
+ {
+  "word": "led",
+  "start": 57.714,
+  "end": 57.878
+ },
+ {
+  "word": "to",
+  "start": 57.918,
+  "end": 58.042
+ },
+ {
+  "word": "stricter",
+  "start": 58.082,
+  "end": 58.453
+ },
+ {
+  "word": "construction",
+  "start": 58.493,
+  "end": 59.028
+ },
+ {
+  "word": "standards",
+  "start": 59.068,
+  "end": 59.48
+ },
+ {
+  "word": "and",
+  "start": 59.52,
+  "end": 59.685
+ },
+ {
+  "word": "one",
+  "start": 59.725,
+  "end": 59.889
+ },
+ {
+  "word": "of",
+  "start": 59.929,
+  "end": 60.053
+ },
+ {
+  "word": "the",
+  "start": 60.093,
+  "end": 60.258
+ },
+ {
+  "word": "longest",
+  "start": 60.298,
+  "end": 60.627
+ },
+ {
+  "word": "trials",
+  "start": 60.667,
+  "end": 60.956
+ },
+ {
+  "word": "in",
+  "start": 60.996,
+  "end": 61.119
+ },
+ {
+  "word": "history.",
+  "start": 61.159,
+  "end": 61.53
+ },
+ {
+  "word": "Cleanup",
+  "start": 61.53,
+  "end": 61.939
+ },
+ {
+  "word": "took",
+  "start": 61.979,
+  "end": 62.235
+ },
+ {
+  "word": "two",
+  "start": 62.275,
+  "end": 62.479
+ },
+ {
+  "word": "weeks.",
+  "start": 62.519,
+  "end": 62.877
+ },
+ {
+  "word": "And",
+  "start": 62.877,
+  "end": 63.033
+ },
+ {
+  "word": "people",
+  "start": 63.073,
+  "end": 63.344
+ },
+ {
+  "word": "said",
+  "start": 63.384,
+  "end": 63.578
+ },
+ {
+  "word": "the",
+  "start": 63.618,
+  "end": 63.773
+ },
+ {
+  "word": "North",
+  "start": 63.813,
+  "end": 64.046
+ },
+ {
+  "word": "End",
+  "start": 64.086,
+  "end": 64.241
+ },
+ {
+  "word": "still",
+  "start": 64.281,
+  "end": 64.514
+ },
+ {
+  "word": "smelled",
+  "start": 64.554,
+  "end": 64.864
+ },
+ {
+  "word": "of",
+  "start": 64.904,
+  "end": 65.021
+ },
+ {
+  "word": "molasses",
+  "start": 65.061,
+  "end": 65.41
+ },
+ {
+  "word": "on",
+  "start": 65.45,
+  "end": 65.566
+ },
+ {
+  "word": "hot",
+  "start": 65.606,
+  "end": 65.761
+ },
+ {
+  "word": "summer",
+  "start": 65.801,
+  "end": 66.073
+ },
+ {
+  "word": "days",
+  "start": 66.113,
+  "end": 66.307
+ },
+ {
+  "word": "for",
+  "start": 66.347,
+  "end": 66.502
+ },
+ {
+  "word": "decades.",
+  "start": 66.542,
+  "end": 66.891
+ }
+]

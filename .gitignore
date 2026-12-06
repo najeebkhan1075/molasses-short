@@ -1,0 +1,15 @@
+node_modules/
+remotion/node_modules/
+remotion/tmp/
+remotion/stills/
+remotion/frames-*/
+remotion/seq-*/
+remotion/range-*.mp4
+out/
+tmp/
+audio/_cache/
+audio/__pycache__/
+voice/voice_raw*.wav
+*.log
+.DS_Store
+remotion/node_modules
