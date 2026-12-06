@@ -1,0 +1,129 @@
+name: Render Molasses Flood (2K)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "00", range: "0-103" }
+          - { name: "01", range: "104-207" }
+          - { name: "02", range: "208-311" }
+          - { name: "03", range: "312-415" }
+          - { name: "04", range: "416-519" }
+          - { name: "05", range: "520-623" }
+          - { name: "06", range: "624-727" }
+          - { name: "07", range: "728-831" }
+          - { name: "08", range: "832-935" }
+          - { name: "09", range: "936-1039" }
+          - { name: "10", range: "1040-1143" }
+          - { name: "11", range: "1144-1247" }
+          - { name: "12", range: "1248-1351" }
+          - { name: "13", range: "1352-1455" }
+          - { name: "14", range: "1456-1559" }
+          - { name: "15", range: "1560-1663" }
+          - { name: "16", range: "1664-1767" }
+          - { name: "17", range: "1768-1871" }
+          - { name: "18", range: "1872-1975" }
+          - { name: "19", range: "1976-2006" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Bundle the composition
+        id: bundle
+        working-directory: remotion
+        run: |
+          SERVE_URL=$(node scripts/bundle-only.mjs | grep '^SERVE_URL=' | cut -d= -f2-)
+          echo "serve_url=$SERVE_URL" >> "$GITHUB_OUTPUT"
+      - name: Render frames for range ${{ matrix.range }}
+        working-directory: remotion
+        env:
+          SERVE_URL: ${{ steps.bundle.outputs.serve_url }}
+        run: |
+          python3 -m http.server 8931 --bind 127.0.0.1 --directory "$SERVE_URL" >/tmp/http8931.log 2>&1 &
+          SRV=$!
+          trap 'kill $SRV 2>/dev/null || true' EXIT
+          sleep 1
+          SERVE_URL=http://127.0.0.1:8931 node scripts/render-frames.mjs "frames-${{ matrix.name }}" "${{ matrix.range }}"
+      - name: Upload frames backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/frames-${{ matrix.name }}/
+          retention-days: 7
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Encode range to mp4
+        working-directory: remotion
+        run: |
+          mkdir -p seq
+          for f in frames-${{ matrix.name }}/element-*.jpeg; do
+            n=$(basename "$f" .jpeg); n=${n#element-}; n=$((10#$n))
+            ln -sf "$PWD/$f" "seq/$(printf '%06d' "$n").jpeg"
+          done
+          FIRST=$(echo "${{ matrix.range }}" | cut -d- -f1)
+          ffmpeg -y -v error -framerate 30 -start_number "$FIRST" -i seq/%06d.jpeg -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
+          echo "range ${{ matrix.range }} encoded, frames=$GOT"
+          test "$GOT" = "$(python3 -c "a,b=map(int,'${{ matrix.range }}'.split('-')); print(b-a+1)")"
+      - name: Upload range mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: range-${{ matrix.name }}
+          path: remotion/range-${{ matrix.name }}.mp4
+          retention-days: 7
+  stitch:
+    name: stitch + mux + QA
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Check the audio mix exists
+        run: |
+          test -f audio/mix.wav || { echo "ERROR: audio/mix.wav not built yet"; exit 1; }
+      - name: Download all range mp4s
+        uses: actions/download-artifact@v4
+        with:
+          pattern: range-*
+          merge-multiple: true
+          path: ranges
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Concatenate, mux audio, QA
+        run: |
+          python3 -m pip install -q numpy pillow
+          ls "$PWD"/ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -c copy silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest molasses-video.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate -of default=nw=1 molasses-video.mp4
+          python3 remotion/scripts/short_qa.py molasses-video.mp4 out/molasses/qa shots.json
+      - name: Upload final mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: molasses-final
+          path: molasses-video.mp4
+          retention-days: 7
