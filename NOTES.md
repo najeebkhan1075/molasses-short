@@ -119,8 +119,9 @@ for GitHub, per instructions. No finished frame was ever re-rendered
 
 ## GitHub (step 10)
 
-- Repo: https://github.com/najeebkhan1075/molasses-short (public). Commit
-  hash: see the follow-up commit that fills this line in.
+- Repo: https://github.com/najeebkhan1075/molasses-short (public), 73
+  files. Initial commit 64c98f8b8de7cf1d8d33cf43b07e80d53c78f702 (this
+  NOTES line filled in by the follow-up commit).
 - Workflow file saved OUTSIDE the repo at
   `~/workspace/molasses-workflow-render.yml` (gh token lacks workflow scope;
   parent adds it via browser). 20 ranges covering 0..2006 continuously
